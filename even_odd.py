@@ -1,9 +1,9 @@
 def even_or_odd():
     numb = int(input("Give a number: "))
     if numb % 2 == 0:
-        print("Its a Even number")
+        print("It's a Even number")
     else:
-        print("Its a odd number")
+        print("It's a odd number")
 
 def main():
     even_or_odd()
